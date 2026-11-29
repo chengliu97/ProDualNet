@@ -6,6 +6,7 @@
 - The specific weights can be downloaded as follows:
 https://drive.google.com/drive/folders/1Sk_tWzGwlmKeJaI_vPQFSIgFlEqBJIzg?usp=sharing
 
+all data: https://drive.google.com/drive/folders/1yqjsMY-VnPUzdr18pdONVHZHNbKVBlEb
 
 This project is based on ProteinMPNN/Pifold/esm/BERT-pytorch, under the License.
 
